@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "static-ad-preflight"
+description = "Inspect static display ad folders and ZIPs against an earlier delivery or CSV brief."
+version = "1.0.0"
+requires-python = ">=3.9"
+readme = "README.md"
+dependencies = ["Pillow>=11.3.0"]
+
+[project.scripts]
+ad-preflight = "preflight:main"
+
+[tool.setuptools]
+py-modules = ["preflight"]
