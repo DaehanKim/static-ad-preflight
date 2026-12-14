@@ -62,7 +62,7 @@ Use trusted working files. Per delivery the limits are 500 files, 8 MB each, 100
 ## Other ways to review a set
 
 - [Ad Set Check](https://kdhorizon64.gumroad.com/ad-set-check) is a free companion for visual comparison in a browser. Load the sample to inspect a changed headline without using a client file.
-- For collecting decisions and delivering approved originals, [try the six-image review demo](https://kdhorizon64.gumroad.com/review-ad-demo). The separate [Banner Set Studio desktop app](https://kdhorizon64.gumroad.com/l/banner-set-studio) is a paid product from the same maker.
+- For collecting decisions and delivering approved originals, [try the six-image review demo](https://kdhorizon64.gumroad.com/review-ad-demo). The separate [Banner Set Studio desktop app](https://kdhorizon64.gumroad.com/l/banner-set-studio?utm_source=github-preflight&utm_medium=documentation&utm_campaign=studio-trials) is a paid product from the same maker.
 
 ## Local tests
 
